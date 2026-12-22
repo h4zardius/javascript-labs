@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторные работы по JavaScript</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #f4f6f9;
+      font-family: "Inter", Arial, sans-serif;
+      color: #1c2c48;
+    }
+    main { width: min(92%, 720px); padding: 40px 10px; }
+    h1 { margin: 0 0 36px; font-size: clamp(30px, 5vw, 52px); letter-spacing: -0.045em; }
+    h1 span { color: #2454bb; }
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-top: 1px solid #bdc8da;
+      padding: 24px 0;
+      color: inherit;
+      font-size: clamp(18px, 3vw, 24px);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:last-child { border-bottom: 1px solid #bdc8da; }
+    a::after { content: "→"; font-weight: 400; color: #2454bb; font-size: 28px; }
+    a:hover { color: #2454bb; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Лабораторные работы<br>по <span>JavaScript</span></h1>
+    <a href="calculator/calculator.html">Калькулятор</a>
+    <a href="form/index.html">Проверка формы регистрации</a>
+    <a href="ajax/index.html">AJAX · Температура в Брюсселе</a>
+  </main>
+</body>
+</html>

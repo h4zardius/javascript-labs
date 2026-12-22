@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Регистрация</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <div class="content">
+      <img src="illustration.png" alt="">
+    </div>
+
+    <form id="form" novalidate>
+      <h1>Регистрация</h1>
+      <div class="field">
+        <label for="username">Имя пользователя</label>
+        <div class="control">
+          <span class="icon user" aria-hidden="true"></span>
+          <input id="username" name="username" placeholder="Имя" maxlength="80"
+                 autocomplete="username" required aria-describedby="username-error">
+        </div>
+        <p class="error" id="username-error" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="email">Электронная почта</label>
+        <div class="control">
+          <span class="icon envelope" aria-hidden="true"></span>
+          <input type="email" id="email" name="email" placeholder="name@example.com"
+                 autocomplete="email" required maxlength="254" aria-describedby="email-error">
+        </div>
+        <p class="error" id="email-error" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="password">Пароль</label>
+        <div class="control">
+          <span class="icon lock" aria-hidden="true"></span>
+          <input type="password" id="password" autocomplete="new-password" required
+                 placeholder="Придумайте пароль" aria-describedby="password-error rules">
+        </div>
+        <p class="error" id="password-error" aria-live="polite"></p>
+        <ul id="rules" aria-label="Требования к паролю">
+          <li id="length">Минимум 8 символов</li>
+          <li id="digit">Цифра</li>
+          <li id="lower">Строчная буква</li>
+          <li id="upper">Заглавная буква</li>
+        </ul>
+      </div>
+
+      <div class="field">
+        <label for="confirm">Подтверждение пароля</label>
+        <div class="control">
+          <span class="icon lock" aria-hidden="true"></span>
+          <input type="password" id="confirm" autocomplete="new-password" required
+                 placeholder="Повторите пароль" aria-describedby="confirm-error">
+        </div>
+        <p class="error" id="confirm-error" aria-live="polite"></p>
+      </div>
+      <button class="action" type="submit">Зарегистрироваться</button>
+      <p class="error" role="alert" id="storage-error"></p>
+    </form>
+  </main>
+</body>
+</html>

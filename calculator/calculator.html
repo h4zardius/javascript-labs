@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Калькулятор</h1>
+    <div class="screen">
+      <div id="expression"></div>
+      <output id="result" class="result" aria-label="Результат">0</output>
+    </div>
+
+    <div class="keys">
+      <div class="functions">
+        <button id="btn_op_root" class="secondary" data-key="sqrt">√</button>
+        <button id="btn_op_square" class="secondary" data-key="square">x²</button>
+        <button id="btn_op_factorial" class="secondary" data-key="factorial">x!</button>
+        <button id="btn_digit_000" class="secondary" data-key="000">000</button>
+        <button id="btn_op_back" class="secondary" data-key="Backspace" aria-label="Стереть цифру">⌫</button>
+      </div>
+
+      <button id="btn_op_clear" class="secondary" data-key="C">C</button>
+      <button id="btn_op_sign" class="secondary" data-key="sign">+/−</button>
+      <button id="btn_op_percent" class="secondary" data-key="%">%</button>
+      <button id="btn_op_div" class="primary" data-key="/">÷</button>
+
+      <button id="btn_digit_7" data-key="7">7</button>
+      <button id="btn_digit_8" data-key="8">8</button>
+      <button id="btn_digit_9" data-key="9">9</button>
+      <button id="btn_op_mult" class="primary" data-key="*">×</button>
+
+      <button id="btn_digit_4" data-key="4">4</button>
+      <button id="btn_digit_5" data-key="5">5</button>
+      <button id="btn_digit_6" data-key="6">6</button>
+      <button id="btn_op_minus" class="primary" data-key="-">−</button>
+
+      <button id="btn_digit_1" data-key="1">1</button>
+      <button id="btn_digit_2" data-key="2">2</button>
+      <button id="btn_digit_3" data-key="3">3</button>
+      <button id="btn_op_plus" class="primary" data-key="+">+</button>
+
+      <button id="btn_digit_0" data-key="0">0</button>
+      <button id="btn_digit_dot" data-key=".">.</button>
+      <button id="btn_op_equal" class="primary execute" data-key="=">=</button>
+    </div>
+
+    <div class="colors">
+      <button id="background" aria-pressed="false">Цвет фона</button>
+      <button id="display" aria-pressed="false">Цвет экрана</button>
+    </div>
+  </main>
+</body>
+</html>

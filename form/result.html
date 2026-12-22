@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Подтверждение регистрации</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="mail.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <div class="content"><img src="illustration.png" alt=""></div>
+    <section class="summary">
+      <h1>Подтверждение регистрации</h1>
+      <p id="empty">Заполните форму регистрации в этой вкладке.</p>
+      <div id="profile" hidden>
+        <dl>
+          <dt>Имя пользователя</dt>
+          <dd id="name"></dd>
+          <dt>Электронная почта</dt>
+          <dd id="address"></dd>
+        </dl>
+        <p>Откройте письмо с подтверждением и нажмите «Отправить» в почтовом приложении.</p>
+        <a class="action" id="mail">Открыть письмо</a>
+      </div>
+      <a class="back" href="index.html">Вернуться к форме</a>
+    </section>
+  </main>
+</body>
+</html>
