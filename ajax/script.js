@@ -63,6 +63,7 @@ function showClimate(records) {
     row.insertCell().textContent = months[i];
     row.insertCell().textContent = month.high;
     row.insertCell().textContent = month.low;
+    row.insertCell().textContent = month.high - month.low;
   });
 
   drawChart([
